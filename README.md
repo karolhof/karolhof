@@ -1,16 +1,36 @@
-## Hi there 👋
+# Karol Alexia Schahovskoy Hoferek
 
-<!--
-**karolhof/karolhof** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | Software Development & Embedded Systems**
 
-Here are some ideas to get you started:
+I'm studying Computer Engineering at Universidad Católica de Córdoba (2023–2028, expected). My interests include software development, databases, embedded systems and computer networks. I am currently contributing to an Autonomous Surface Vehicle (ASV) research project, focusing on wireless communication hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [ASV Communication Hardware](https://github.com/karolhof/ASV-PCBs) | Transmitter and receiver PCB designs for an ongoing research project | ESP32, LoRa, SPI, UART, KiCad |
+| [Projectile Motion Game](https://github.com/martu310/Proyecto2024-Schahovskoy-Bergia-Polanco) · [Play online](https://martu310.github.io/Proyecto2024-Schahovskoy-Bergia-Polanco/) | Collaborative 2D browser game with three difficulty levels | JavaScript, HTML, CSS |
+| [Digital Delay Circuit](https://github.com/karolhof/delayCircuitDigital) | Electronic schematic and PCB design | KiCad, NE555, CMOS logic |
+| [Software Architecture — Go](https://github.com/karolhof/ucc-arqSoft1) | Academic examples covering APIs, authentication, persistence and testing | Go, JWT, GORM |
+| [Programming II](https://github.com/karolhof/PROGRAMACION-II) | Academic exercises in pointers, object-oriented programming and inheritance | C++ |
+
+Additional academic work includes a collaborative football data management project using C++, AVL trees and CSV processing (private repository), and an STM32 light-tracking system with local and UART interfaces.
+
+## Technical skills
+
+- **Programming:** C, C++, Python, JavaScript; foundational Go and Assembly
+- **Web:** React, HTML, CSS
+- **Databases:** SQL, MySQL
+- **Embedded systems:** STM32, ESP32, Arduino, UART, SPI, I2C, LoRa
+- **Tools and networks:** GitHub, Docker, KiCad, Cisco Packet Tracer, TCP/IP
+- **Computer science:** Object-oriented programming, data structures and algorithms
+
+## Education & languages
+
+- Computer Engineering — Universidad Católica de Córdoba, expected graduation 2028
+- English: C1 Advanced (Cambridge English, 2022)
+- Spanish: native
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/karol-alexia-schahovskoy-hoferek-036033244)
