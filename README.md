@@ -9,6 +9,7 @@ I'm studying Computer Engineering at Universidad Católica de Córdoba (2023–2
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [ASV Communication Hardware](https://github.com/karolhof/ASV-PCBs) | Transmitter and receiver PCB designs for an ongoing research project | ESP32, LoRa, SPI, UART, KiCad |
+| [Gym Management Platform](https://github.com/AgustinaMBosia/Practico-Integrado-2025-Bosia-Lucio-Schahovskoy) | Collaborative full-stack application for gym activities, user authentication and enrollment management (2025) | Go, Gin, React, MySQL, GORM, JWT, Docker Compose |
 | [Projectile Motion Game](https://github.com/martu310/Proyecto2024-Schahovskoy-Bergia-Polanco) · [Play online](https://martu310.github.io/Proyecto2024-Schahovskoy-Bergia-Polanco/) | Collaborative 2D browser game with three difficulty levels | JavaScript, HTML, CSS |
 | [Digital Delay Circuit](https://github.com/karolhof/delayCircuitDigital) | Electronic schematic and PCB design | KiCad, NE555, CMOS logic |
 | [Software Architecture — Go](https://github.com/karolhof/ucc-arqSoft1) | Academic examples covering APIs, authentication, persistence and testing | Go, JWT, GORM |
